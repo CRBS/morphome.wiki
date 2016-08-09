@@ -12,11 +12,11 @@ The following metrics are quantified and reported for **all** organelles from a 
 * **centroid_y** - Y coordinate of the center of gravity. Reported in μm.
 * **centroid_z** - Z coordinate of the center of gravity. Reported in μm.
 * **crofton_perimeter** - For each of the 8 InterceptI measures, VarDiameterI is the product of InterceptI with the distance between interception points. The Crofton perimeter is the average of those 8 VarDiameter measures. Reported in μm.
-* **elongation** - 
-* **euler_number_3d** -
-* **equivalent_diameter** - μm.
-* **feret_shape_3d** -
-* **flatness** -
-* **shape_va3d** - 
-* **orientation_phi** -
-* **orientation_theta** -
+* **elongation** - The ratio of the medium to the largest eigenvalue of the covariance matrix. Elongated objects will have small values close to 0.
+* **euler_number_3d** - One minus the number of holes in the 3D object.
+* **equivalent_diameter** - Equivalent spherical diameter. Reported in μm.
+* **feret_shape_3d** - Feret shape factor is defined as D/d, where d is the minimum Feret diameter and D is the maximum Feret diameter in the orthogonal direction (90 deg from the minimum Feret diameter). Feret measures rely on sampling in a distribution of different directions (31 directions by default).
+* **flatness** - The ratio of the smallest to the medium eigenvalue of the covariance matrix. Flat objects have small values close to 0.
+* **shape_va3d** - A shape factor that is equal to one for a perfect sphere. The exact equation is given in Amira's help files, under the 'Module: Label Analysis' page.
+* **orientation_phi** - Phi orientation of the particle in degrees [0,+90], computed with the inertia moments.
+* **orientation_theta** - Theta orientation of the particle in degrees [-180,180], computed with the inertia moments. 

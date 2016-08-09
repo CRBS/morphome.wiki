@@ -48,6 +48,7 @@ The following metrics are quantified and reported for **all** organelles from a 
 
 ## Mitochondrion Specific Metrics  
 
+
 * **n_branches** - Number of branches in the mitochondrion. Branches are identified from a central skeleton through the 3D object, generated using the TEASAR algorithm implementation in Amira. For more details, see: [Sato et al. "TEASAR: Tree-structure extraction algorithm for accurate and robust skeletons." Computer Graphics and Applications, 2000. Proceedings. The Eighth Pacific Conference on. IEEE, 2000.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=883951&tag=1)
 * **total_length** - Sum length of all mitochondrion branches. Reported in μm.
 * **n_nodes** - Total number of nodes in the mitochondrial skeleton.
@@ -60,3 +61,4 @@ The following metrics are quantified and reported for **all** organelles from a 
 * **branch_N_orientation_theta** - Polar angle for the segment's orientation in spherical coordinates (see [http://en.wikipedia.org/wiki/Spherical_coordinates](http://en.wikipedia.org/wiki/Spherical_coordinates)). Theta represents the angle formed with the Z-axis and varies in the range [0, 90] degrees. The orientation is calculated using the segment's terminating nodes.
 * **branch_N_orientation_phi** - Azimuthal angle of the segment's orientation in spherical coordinates. Phi is the angle in the xy plane, measured from the x-axis towards the y-axis in the range [0, 360[ degrees. The orientation is calculated using the segment's terminating nodes.
 
+![Branched Mitochondrion](https://googledrive.com/host/0B5cNal5REZCfWHNZNV9YSHJqZGs/mitochondrion_branched.jpg)

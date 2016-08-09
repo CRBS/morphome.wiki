@@ -1,3 +1,19 @@
+This page contains descriptions of the metrics output to organelle-specific CSV files by morphome.
+
+Links for quick navigation: 
+
+[Generic Metrics](#generic-metrics)  
+
+[Nucleus Specific Metrics](#nucleus-specific-metrics)  
+
+[Mitochondrion Specific Metrics](#mitochondrion-specific-metrics)  
+
+
+***
+
+
+## Generic Metrics
+
 The following metrics are quantified and reported for **all** organelles directly from the remeshed and smoothed surface:
 
 * **surface_area** - The surface area of the remeshed/smoothed mesh. Reported in μm2.
@@ -20,3 +36,7 @@ The following metrics are quantified and reported for **all** organelles from a 
 * **shape_va3d** - A shape factor that is equal to one for a perfect sphere. The exact equation is given in Amira's help files, under the 'Module: Label Analysis' page.
 * **orientation_phi** - Phi orientation of the particle in degrees [0,+90], computed with the inertia moments.
 * **orientation_theta** - Theta orientation of the particle in degrees [-180,180], computed with the inertia moments. 
+
+## Nucleus Specific Metrics
+
+## Mitochondrion Specific Metrics

@@ -37,6 +37,15 @@ The following metrics are quantified and reported for **all** organelles from a 
 * **orientation_phi** - Phi orientation of the particle in degrees [0,+90], computed with the inertia moments.
 * **orientation_theta** - Theta orientation of the particle in degrees [-180,180], computed with the inertia moments. 
 
-## Nucleus Specific Metrics
+## Nucleus Specific Metrics  
+
+* **n_folds** - The number of folds found on the nuclear surface. Folds are identified by finding large, contiguous regions of mesh triangles with highly positive values of the Shape Index. The Shape Index is a metric used to quantify the local shape of a surface, and ranges from values of -1 to +1, where highly negative values correspond to highly convex regions and highly positive values correspond to highly concave regions. For more information, see: [J. Koenderink and A. van Doorn, ``Surface shape and curvature scales,'' IVC, vol. 10, pp. 557-565, 1992. ](http://www.sciencedirect.com/science/article/pii/026288569290076F)
+* **surface_area_fold** - The total surface area of the nucleus belonging to folded regions. Reported in μm2.
+* **fold_area_ratio** - The ratio of folded to unfolded regions of the nuclear surface. Computed as: surface_area_fold / surface_area. 
+* **volume_convex_hull** - The volume of the nuclear convex hull. The convex hull 3D shape with minimal volume that encloses all mesh vertices. For more information, see:  [https://en.wikipedia.org/wiki/Convex_hull](https://en.wikipedia.org/wiki/Convex_hull)
+* **convex_hull_difference** - The difference of the nucleus volume from the convex hull volume.
+* **willmore_energy** - A quantitative measure of how much a given surface deviates from a perfect sphere. The Willmore Energy is computed as the discrete integral of the square of the mean curvature minus the Gaussian curvature. Both Gaussian and mean curvature scalar fields are computed in Amira. A perfect sphere has a Willmore Energy of zero, and this value increases as the surface becomes more convoluted. Thus, folded nuclei would be expected to have higher Willmore Energy values. For more information, see: [https://en.wikipedia.org/wiki/Willmore_energy](https://en.wikipedia.org/wiki/Willmore_energy)
+
+
 
 ## Mitochondrion Specific Metrics

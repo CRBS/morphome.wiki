@@ -46,6 +46,17 @@ The following metrics are quantified and reported for **all** organelles from a 
 * **convex_hull_difference** - The difference of the nucleus volume from the convex hull volume.
 * **willmore_energy** - A quantitative measure of how much a given surface deviates from a perfect sphere. The Willmore Energy is computed as the discrete integral of the square of the mean curvature minus the Gaussian curvature. Both Gaussian and mean curvature scalar fields are computed in Amira. A perfect sphere has a Willmore Energy of zero, and this value increases as the surface becomes more convoluted. Thus, folded nuclei would be expected to have higher Willmore Energy values. For more information, see: [https://en.wikipedia.org/wiki/Willmore_energy](https://en.wikipedia.org/wiki/Willmore_energy)
 
+## Mitochondrion Specific Metrics  
 
+* **n_branches** - Number of branches in the mitochondrion. Branches are identified from a central skeleton through the 3D object, generated using the TEASAR algorithm implementation in Amira. For more details, see: [Sato et al. "TEASAR: Tree-structure extraction algorithm for accurate and robust skeletons." Computer Graphics and Applications, 2000. Proceedings. The Eighth Pacific Conference on. IEEE, 2000.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=883951&tag=1)
+* **total_length** - Sum length of all mitochondrion branches. Reported in μm.
+* **n_nodes** - Total number of nodes in the mitochondrial skeleton.
+* **n_intermediate_nodes** - Number of inner nodes in the skeleton. An intermediate node is defined as having exactly two incident segments. These should be relatively rare.
+* **n_terminal_nodes** - Number of ending nodes in the skeleton. A terminal node is defined as having exactly one incident segment.
+* **n_branching_nodes** - Number of branching nodes in the skeleton. A branching node is defined as having three or more incident segments.
+* **n_isolated_nodes** - Number of isolated nodes in the skeleton. An isolated node is defined as having zero incident segments. These should not exist, and are indicative that something went wrong with the meshing and/or analysis.
+* **branch_N_length** - Length of branch N, reported in μm.
+* **branch_N_mean_radius** - For each Point in the branch segment N, a certain thickness can be associated with it according to the skeletonization procedure, which generated it. The skeletonization procedure extracts the thickness directly from the gray values using a user-specified threshold . In this case, therefore, the thickness is calculated as the average thickness across all the Points framing the Segment.
+* **branch_N_orientation_theta** - Polar angle for the segment's orientation in spherical coordinates (see [http://en.wikipedia.org/wiki/Spherical_coordinates](http://en.wikipedia.org/wiki/Spherical_coordinates)). Theta represents the angle formed with the Z-axis and varies in the range [0, 90] degrees. The orientation is calculated using the segment's terminating nodes.
+* **branch_N_orientation_phi** - Azimuthal angle of the segment's orientation in spherical coordinates. Phi is the angle in the xy plane, measured from the x-axis towards the y-axis in the range [0, 360[ degrees. The orientation is calculated using the segment's terminating nodes.
 
-## Mitochondrion Specific Metrics

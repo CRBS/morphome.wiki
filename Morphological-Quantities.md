@@ -2,11 +2,9 @@ This page contains descriptions of the metrics output to organelle-specific CSV 
 
 Links for quick navigation: 
 
-[Generic Metrics](#generic-metrics)  
-
-[Nucleus Specific Metrics](#nucleus-specific-metrics)  
-
-[Mitochondrion Specific Metrics](#mitochondrion-specific-metrics)  
+* [Generic Metrics](#generic-metrics)  
+* [Nucleus Specific Metrics](#nucleus-specific-metrics)  
+* [Mitochondrion Specific Metrics](#mitochondrion-specific-metrics)  
 
 
 ***

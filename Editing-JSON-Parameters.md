@@ -13,6 +13,7 @@ Links for quick navigation:
 
 
 ## Overview of the JSON File Structure  
+Below is an example of the JSON file structure used by morphome. The example shown here is for mitochondrion objects. The meanings of each parameter are discussed in the ensuing sections of this wiki page.
 
     {
         "mitochondrion": {

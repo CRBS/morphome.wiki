@@ -45,9 +45,13 @@ Links for quick navigation:
 * **surface_green** - Green value of the color of the surface displayed, ranging from 0 to 1.
 * **surface_blue** - Blue value of the color of the surface displayed, ranging from 0 to 1.
 * **surface_triangle_multiplier** - 
+
+![](https://googledrive.com/host/0B5cNal5REZCfLThpQVlHOEQ1bXM/surface_triangle_multiplier.jpg)
+
 * **surface_smooth_iterations** -
 * **surface_smooth_lambda** - 
 
+![](https://googledrive.com/host/0B5cNal5REZCfLThpQVlHOEQ1bXM/surface_smooth.jpg)
 
 ## Skeleton Parameters  
 
@@ -55,6 +59,9 @@ Links for quick navigation:
 * **skeleton_smooth_coefficient1** -
 * **skeleton_smooth_coefficient2** -
 * **skeleton_smooth_iterations** -
+
+![](https://googledrive.com/host/0B5cNal5REZCfLThpQVlHOEQ1bXM/skeleton_smooth.jpg)
+
 * **node_red** - Red value of skeleton nodes, ranging from 0 to 1.
 * **node_green** - Green value of skeleton nodes, ranging from 0 to 1.
 * **node_blue** - Blue value of skeleton nodes, ranging from 0 to 1.

@@ -1,3 +1,5 @@
+[gifsicle]: http://www.lcdf.org/gifsicle/
+
 This page describes, in depth, how to employ custom settings to the morphome analysis pipeline by creating a custom JSON file in a format recognized by morphome.
 
 The custom JSON file must be in the same format as the defaults.json file contained within the morphome package at: morphome/json/defaults.json. Therefore, it is typically good practice to just copy this file to another location and edit the copy.
@@ -70,3 +72,7 @@ Below is an example of the JSON file structure used by morphome. The example sho
 ## Animation Parameters  
 
 * **write_animation** - When set to 1, a series of 18 TIF images of the object will be written to disk. The TIF images correspond to a 360 degree rotation about the center of the object, with each image corresponding to an incremental 20 degree rotation. When write_animation is set, the Amira GUI will be launched, as this is necessary for writing images and animations. When write animation is not set (i.e. equal to zero), Amira will be launched in -no_gui mode, such that all computations are performed without the GUI.
+
+Below is an example GIF animation made from these images using [Gifsicle][gifsicle]:  
+
+![](https://googledrive.com/host/0B5cNal5REZCfLThpQVlHOEQ1bXM/mito_anim_1.gif)

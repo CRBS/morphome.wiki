@@ -1,1 +1,0 @@
-![](https://googledrive.com/host/0B5cNal5REZCfLThpQVlHOEQ1bXM/mito_anim_1.gif)
